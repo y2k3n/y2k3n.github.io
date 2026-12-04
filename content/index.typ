@@ -6,8 +6,10 @@
     #html.div(style: "display: flex;")[
       #html.div(style: "width: 50%; font-size: 0.9rem; line-height: 1.44;")[
         _PhD Student \
-        #link("https://cse.hkust.edu.hk/")[Department of Computer Science and Engineering] \
-        #link("https://hkust.edu.hk/")[Hong Kong University of Science and Technology]_
+        #link("https://cse.hkust.edu.hk/")[Department of Computer Science and
+          Engineering] \
+        #link("https://hkust.edu.hk/")[Hong Kong University of Science and
+          Technology]_
       ]
       #html.div(style: "width: 50%; text-align: right;")[
         #link("mailto:ywangvz@cse.ust.hk")[#text("ywangvz@cse.ust.hk")] \
@@ -21,8 +23,8 @@
 
     I am a 1#super[st] year PhD student advised by #link(
       "https://shenjiasi.com/",
-    )[Prof. Jiasi Shen]. I am interested in programming languages and software
-    engineering, as well as human languages.
+    )[Prof. Jiasi Shen]. I am interested in software engineering and human
+    languages.
 
     // = About this site
 
