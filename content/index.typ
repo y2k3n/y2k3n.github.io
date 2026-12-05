@@ -23,8 +23,8 @@
 
     I am a 1#super[st] year PhD student advised by #link(
       "https://shenjiasi.com/",
-    )[Prof. Jiasi Shen]. I am interested in software engineering and human
-    languages.
+    )[Prof. Jiasi Shen]. I am interested in software engineering, as well as
+    human languages.
 
     // = About this site
 
